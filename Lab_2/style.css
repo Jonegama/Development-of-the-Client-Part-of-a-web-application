@@ -1,0 +1,62 @@
+.p {
+    text-decoration: overline underline;
+    text-align: center;
+}
+.lab_2 {
+    padding-top: 10%;
+    position: center;
+}
+
+.p1 {
+    color: #C5C6C7;
+    text-decoration: overline underline;
+}
+
+.p2 {
+    color: #70cbff;
+    text-decoration: underline;
+}
+
+.p3 {
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+.rec {
+    text-align: center;
+    padding-top: 1.5px;
+    padding-bottom: 1.5px;
+    margin-top: 1.5px;
+    margin-bottom: 1.5px;
+    background-image:url("https://sun9-40.userapi.com/impg/Ban3ASu6AwZsdnTbS-vOBEclDFNMNG5T79XY_g/nZo4B6vMclQ.jpg?size=1280x1280&quality=96&sign=6828072ca03a547c5dc2c1cb671de803&type=album");
+}
+
+.imger {
+    width: 250px;
+    height: 450px;
+    position: absolute;
+    top: 350px;
+    left: 50%;
+    margin: 125px 0 0 -125px;
+}
+
+body {
+ background-color: #0b0b0c;
+ color: #C3073F;
+ /*background-color: #8d8d92;*/
+ /*color: #2907c3;*/
+ margin-left: auto;
+ margin-right: auto;
+}
+
+.button_1 {
+    background-attachment: fixed;
+    background-position-x:right;
+    background-color: #C3073F;
+    color: #C5C6C7;
+    width: 200px;
+    height: 50px;
+    border-radius: 50%;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+}

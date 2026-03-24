@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гофман Е.В.</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+
+<body>
+  <div class="lab_12">
+    <h1 class="p">Приветсвуем вас на нашем сайте с использование JavaScript</h1>
+    <h1 class="p">Задание №1</h1>
+    <p class="p3">Кнопка для вывода значения</p>
+  
+    <form name="publ">
+      <p class="p3"><b>Введите ваше число:</b><br>
+      <input class="input_main" type="text" id="input">
+      </p>
+      <p class="p3" id="inp">Ваш результат</p>
+    </form>
+  
+    <script>
+      function sqrtX(){
+      var input;
+        input = document.getElementById("input").value;
+        input = Math.sqrt(input);
+        document.getElementById("inp").innerHTML = input;
+      }
+    </script>
+  
+    <button class= "button_1" onclick="sqrtX()">Решить</button>
+  </div>
+
+  <hr>
+
+  <div>
+    <h1 class="p">Задание №2</h1>
+    <form name="pub">
+      <p class="p3"><b>Введите текс для замены</b><br>
+      <input class="input_main" type="text" id="inputt">
+      </p>
+      <div class="div1">
+        <a class="input_main" id="inpp">Здесь будет отображаться ваш текст</a>
+      </div>
+    </form>
+    <button class="button_2" onclick="change()">>Нажми кнопку для замены текста<</button>
+  
+    <script>
+  
+      function change() {
+        var inputT;
+        inputT = document.getElementById("inputt").value;
+        document.getElementById("inpp").innerHTML = inputT;   
+      }
+    
+    </script>
+  </div>
+
+  <hr>
+
+  <div>
+    <h1 class="p">Задание №3</h1>
+    <script type="text/javascript">
+
+      // Создаем объект car
+      var flat = new Object();
+      // Создаем и инициализируем свойства объекта
+      flat.model = "TravelMate|P";
+      flat.bild = "ACER";
+      flat.cost = "16.999₽";
+  
+      // Функция которая отобразит свойства в таблице
+      function getFlat()
+      {
+  
+      // Получаем элемент по id
+      document.getElementById('flat_model').innerHTML = flat.model;
+      document.getElementById('flat_bild').innerHTML = flat.bild;
+      document.getElementById('flat_cost').innerHTML = flat.cost;
+  
+      // делаем таблицу видимой
+      document.getElementById('flat').style.display = "block";
+      document.getElementById('flat').style.color = "blue";
+      document.getElementById('flat').style.marginLeft = "568px";
+      }
+  
+    </script>
+  
+    <input class= "button_1" onclick="getFlat()" type="button" id="bttnGetCar" value="Получить свойства" />
+    <div class="div1" style="text-align: center;">
+      <table class="table" id="flat" style="display: none;">
+        <caption>Компьютер</caption>
+        <tr>
+          <td>Модель</td>
+          <td id="flat_model"></td>
+        </tr>
+        <tr>
+          <td>Производитель</td>
+          <td id="flat_bild"></td>
+        </tr>
+        <tr>
+          <td>Цена</td>
+          <td id="flat_cost"></td>
+        </tr>
+      </table> 
+    </div>
+
+  </div>
+
+</body>
+</html>

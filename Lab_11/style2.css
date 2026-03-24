@@ -1,0 +1,49 @@
+body {
+color: #000000;
+font-family: Arial, Times New Roman;
+font-size: 15px;
+background-color:lightgrey ;
+margin: 0px;/* Сраный отступ*/
+}
+
+.leftSideBar {
+background: #1baf5d;
+float: left;
+width: 10%;
+height: 460px;
+}
+
+.rightSideBar {
+background: #1baf5d;
+float: right;
+width: 10%;
+height: 460px;
+}
+
+.leftFooter {
+background: #ff0404;
+color: white;
+height: 80px;
+width: 50%;
+position: fixed;
+left: 0px; bottom: 0;
+}
+
+.rightFooter {
+background: mediumvioletred;
+color: white;
+height: 80px;
+width: 50%;
+position: fixed;
+right: 0; bottom: 0;
+}
+
+header {
+background: royalblue;
+height: 150px;
+width: 100%;
+}
+
+
+
+

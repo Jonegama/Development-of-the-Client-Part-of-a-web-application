@@ -1,0 +1,135 @@
+table {
+    color: blanchedalmond;
+    text-align: center;
+    border-radius: 5%;
+    width: 200; 
+    border: 1; 
+    display: inline-block;
+}
+
+.aqua {
+    background-color: aqua;
+    color: #000;
+}
+
+.bisque {
+    background-color: bisque;
+    color: #000;
+}
+
+.red {
+    background-color: red;
+    color: #000;
+}
+
+.blue {
+    background-color: blue;
+    color: #000;
+}
+
+.green {
+    background-color: green;
+    color: #000;
+}
+
+.yellow {
+    background-color: yellow;
+    color: #000;
+}
+
+.p {
+    text-decoration: overline underline;
+    text-align: center;
+}
+
+.pos {
+    text-align: center;
+}
+
+.rec {
+    text-align: center;
+    display: block;
+    padding-top: 1.5px;
+    padding-bottom: 1.5px;
+    margin-top: 1.5px;
+    margin-bottom: 1.5px;
+    background-image:url("https://sun9-82.userapi.com/impg/Pe8i3SFqmidtj4KMzpOUpLZG7_gpJBZlJf0P_Q/l_9_kTFC5rQ.jpg?size=1280x960&quality=96&sign=95f74feb25a81270ccf516de9c6e8871&type=album");
+    background-position: center;
+}
+
+.rec_end {
+    text-align: center;
+    display: block;
+    padding-top: 1.5px;
+    padding-bottom: 1.5px;
+    margin-top: 1.5px;
+    margin-bottom: 1.5px;
+}
+
+.rec_end_img {
+    text-align: center;
+    display: block;
+    padding-top: 200px;
+    padding-bottom: 300px;
+    background-image:url("https://sun9-85.userapi.com/impg/hRQpC8evpgIg7I2q0Ncse8i7cYHwaR6G8nkHFw/vyByl2ky9TA.jpg?size=1280x960&quality=96&sign=4926b5fe138715c9fefb6edb4bb78823&type=album");
+    background-position: center;
+}
+
+.imger {
+    width: 150px;
+    height: 250px;
+}
+
+.imger_my {
+    width: 250px;
+    height: 350px;
+}
+
+.img {
+    text-align: center;
+}
+
+body {
+ background-color: rgb(0, 0, 0);
+ color: #a391c0;
+ /*background-color: #8d8d92;*/
+ /*color: #2907c3;*/
+ margin-left: auto;
+ margin-right: auto;
+}
+
+::-webkit-scrollbar {
+    width: 0;
+  }
+
+.button_1 {
+    background-attachment: fixed;
+    background-position-x:right;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    width: 200px;
+    height: 50px;
+    border-radius: 50%;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+#button_1 {
+    background-attachment: fixed;
+    background-position-x:right;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    width: 200px;
+    height: 50px;
+    border-radius: 50%;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+#button_1:active {
+    background-color: #535353 no-repeat bottom;
+    }
+
+.p2 {
+    color: rgb(1, 247, 255);
+}

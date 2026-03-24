@@ -1,0 +1,92 @@
+.p {
+    text-decoration: overline underline;
+    text-align: center;
+}
+
+.lab_2 {
+    padding-top: -5%;
+    position: center;
+}
+
+.p1 {
+    position: center;
+    color: #C5C6C7;
+    text-decoration: overline underline;
+}
+
+.p2 {
+    font-family: 'Times New Roman', Times, serif;
+    position: center;
+    color: #70cbff;
+}
+
+.top {
+    font-size: 15px;
+    position: center;
+    color: #70cbff;
+}
+
+.p3 {
+    position: center;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+.p4 {
+    color:turquoise;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+
+.rec {
+    margin: 250px 0px 0px 0px;
+    position: center;
+    text-align: center;
+    padding-top: 1.5px;
+    padding-bottom: 1.5px;
+}
+
+.imger {
+    width: 250px;
+    height: 450px;
+    position: absolute;
+    top: 350px;
+    left: 50%;
+    margin: 125px 0 0 -125px;
+}
+
+body {
+    background-color: #0b0b0c;
+    color: #5fdbdb;
+    /*background-color: #8d8d92;*/
+    /*color: #2907c3;*/
+    margin-left: auto;
+    margin-right: auto;
+    position: center;
+}
+
+.button_1 {
+    background-attachment: fixed;
+    background-position-x:right;
+    background-color: #4dbde9;
+    color: #2102ad;
+    width: 300px;
+    height: 30px;
+    border-radius: 35%;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.button_2 {
+    background-attachment: fixed;
+    background-position-x:right;
+    background-color: #4dbde9;
+    color: #2102ad;
+    width: 150px;
+    height: 25px;
+    border-radius: 20%;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+}
+

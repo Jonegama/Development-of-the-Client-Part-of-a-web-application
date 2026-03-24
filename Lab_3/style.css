@@ -1,0 +1,56 @@
+.heading {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    position: center;
+    text-decoration: overline;
+    text-align: center;
+    font-size: 40px;
+}
+
+.end {
+    text-align: center;
+    text-decoration: underline;
+    font-size: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.text_center {
+    text-align: center;
+    font-weight: bolder;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.text_left {
+    font-weight: bolder;
+    padding-left: 50px;
+    text-align: left;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.text_right {
+    font-weight: bolder;
+    padding-right: 50px;
+    text-align: right;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.rec {
+    text-align: center;
+    padding-top: 75px;
+    padding-bottom: 75px;
+    border-radius: 45%;
+    background-image:url("https://img2.goodfon.ru/original/5616x3744/2/76/listya-osen-listopad.jpg");
+}
+
+
+body {
+    background-color: #ee9c31;
+    color: #180d35;
+    /*background-color: #8d8d92;*/
+    /*color: #2907c3;*/
+    margin-left: auto;
+    margin-right: auto;
+}
+

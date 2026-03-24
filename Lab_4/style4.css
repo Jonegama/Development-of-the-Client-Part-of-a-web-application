@@ -1,0 +1,108 @@
+body {
+    background-color: #b9cad1;
+}
+
+p {
+    display: block;
+    margin-block-start: 5px;
+    margin-block-end: 5px;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+
+.red {
+    color: red;
+}
+
+.green {
+    color: green;
+}
+
+.gold {
+    color: gold;
+}
+
+.text_1 {
+    color: red;
+    font-style: italic;
+    padding-left: 50px;
+    text-align: left;
+    font-size: 20px;
+    margin-left: 45px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.text_2 {
+    font-weight: bolder;
+    padding-left: 50px;
+    text-align: left;
+    font-size: 20px;
+    margin-left: 45px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.text_3 {
+    padding-left: 50px;
+    text-decoration: underline;
+    text-align: left;
+    font-size: 20px;
+    margin-left: 45px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.text_4 {
+    font-weight: bolder;
+    font-style: italic;
+    padding-left: 50px;
+    text-align: left;
+    font-size: 20px;
+    margin-left: 45px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.text_5 {
+    text-align: center;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.text_6 {
+    color: orange;
+    text-align: center;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.text_7 {
+    padding-right: 50px;
+    text-align: right;
+    font-size: 20px;
+    margin-right: 45px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.text_8 {
+    color: red;
+    font-weight: bolder;
+    padding-right: 50px;
+    text-align: right;
+    font-size: 20px;
+    margin-right: 45px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.rec {
+    text-align: center;
+    margin-top: 100px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    border-radius: 45%;
+    background-color: rgb(255, 255, 255);
+}
+
+.end {
+    text-align: right;
+    font-size: 15px;
+    margin-right: 75px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
